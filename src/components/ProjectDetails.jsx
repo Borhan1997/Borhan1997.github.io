@@ -12,13 +12,13 @@ const ProjectDetails = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center w-full h-full overflow-hidden backdrop-blur-sm">
       <motion.div
-        className="relative max-w-2xl border shadow-sm rounded-2xl bg-gradient-to-l from-midnight to-navy border-white/10"
+        className="relative max-w-2xl border shadow-sm rounded-2xl bg-[#121212] border-white/10"
         initial={{ opacity: 0, scale: 0.5 }}
         animate={{ opacity: 1, scale: 1 }}
       >
         <button
           onClick={closeModal}
-          className="absolute z-10 p-3 rounded-sm top-3 right-3 md:top-5 md:right-5 bg-midnight hover:bg-gray-500"
+          className="absolute z-10 p-3 rounded-sm top-3 right-3 md:top-5 md:right-5 bg-[#121212] hover:bg-gray-500"
         >
           <img src="assets/close.svg" className="w-6 h-6" />
         </button>
@@ -40,8 +40,8 @@ const ProjectDetails = ({
                 rel="noopener noreferrer"
                 aria-disabled={!url}
                 title={url ? undefined : "Link coming soon"}
-                className={`inline-flex items-center gap-1 px-5 py-2 font-medium text-white border rounded-full bg-midnight/80 border-white/20 hover-animation ${
-                  url ? "cursor-pointer hover:bg-midnight" : "cursor-not-allowed opacity-60"
+                className={`inline-flex items-center gap-1 px-5 py-2 font-medium text-white border rounded-full bg-[#121212]/80 border-white/20 hover-animation ${
+                  url ? "cursor-pointer hover:bg-[#121212]" : "cursor-not-allowed opacity-60"
                 }`}
               >
                 {label}
@@ -65,7 +65,7 @@ const ProjectDetails = ({
                     alt={tag.name}
                     className="rounded-lg size-10 hover-animation"
                   />
-                  <span className="absolute z-10 px-2 py-1 mb-2 text-xs font-medium text-white -translate-x-1/2 rounded-md opacity-0 pointer-events-none left-1/2 bottom-full whitespace-nowrap bg-midnight border border-white/10 group-hover:opacity-100 transition-opacity duration-200">
+                  <span className="absolute z-10 px-2 py-1 mb-2 text-xs font-medium text-white -translate-x-1/2 rounded-md opacity-0 pointer-events-none left-1/2 bottom-full whitespace-nowrap bg-[#121212] border border-white/10 group-hover:opacity-100 transition-opacity duration-200">
                     {tag.name}
                   </span>
                 </div>

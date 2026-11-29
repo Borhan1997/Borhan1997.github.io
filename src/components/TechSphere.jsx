@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Canvas } from "@react-three/fiber";
 import { Html, OrbitControls } from "@react-three/drei";
+import CanvasGuard from "./CanvasGuard";
 
 const LOGOS = [
   "python",
@@ -97,6 +98,24 @@ export function TechSphere() {
       ref={box}
       className="size-[16rem] md:size-[18rem] cursor-grab active:cursor-grabbing"
     >
+      <CanvasGuard
+        fallback={
+          <ul className="flex flex-wrap items-center justify-center gap-2 size-full content-center">
+            {LOGOS.map((name) => (
+              <li
+                key={name}
+                className="p-1.5 rounded-full size-10 bg-primary ring-1 ring-white/20"
+              >
+                <img
+                  src={`/assets/logos/${name}.svg`}
+                  alt={name}
+                  className="object-contain size-full"
+                />
+              </li>
+            ))}
+          </ul>
+        }
+      >
       <Canvas
         camera={{ position: [0, 0, 6], fov: 45 }}
         dpr={[1, 1.5]}
@@ -110,6 +129,7 @@ export function TechSphere() {
           autoRotateSpeed={1.5}
         />
       </Canvas>
+      </CanvasGuard>
     </div>
   );
 }

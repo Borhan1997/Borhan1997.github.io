@@ -14,7 +14,7 @@ const About = () => {
         <div className="flex items-end grid-default-color grid-1">
           <img
             src="assets/coding-pov.png"
-            className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
+            className="absolute w-[130%] max-w-none -right-[30%] top-3 rounded-2xl shadow-2xl shadow-black/60 opacity-30 md:opacity-100 md:w-[120%] md:-right-[28%] md:top-6"
           />
           <div className="z-10">
             <p className="headtext">Hi, I'm Borhan 👋</p>

@@ -17,8 +17,10 @@ const Project = ({
   return (
     <>
       <div
-        className={`flex flex-col overflow-hidden border rounded-2xl border-white/10 bg-gradient-to-l from-midnight to-navy ${
-          isActive ? "hover-animation" : "opacity-60 grayscale"
+        className={`group flex flex-col overflow-hidden border rounded-2xl border-white/10 bg-[#121212] transition-colors ${
+          isActive
+            ? "hover-animation hover:bg-[#1f7a4a] hover:border-[#57db96]/50"
+            : "opacity-60 grayscale"
         }`}
       >
         <img
@@ -28,7 +30,7 @@ const Project = ({
         />
         <div className="flex flex-col flex-1 p-5">
           <p className="text-2xl">{title}</p>
-          <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-sand">
+          <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-sand transition-colors group-hover:text-white">
             {tags.map((tag) => (
               <span key={tag.id}>{tag.name}</span>
             ))}
