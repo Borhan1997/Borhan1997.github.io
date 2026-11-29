@@ -3,7 +3,7 @@ export const myProjects = [
     id: 1,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "active",
-    title: "AI Teammates for everyday Tasks",
+    title: "Crewmate : AI Teammates for everyday Tasks",
     description:
       "An open-source alternative to Grok Bot: AI teammates that each have a job, a memory and a cloud computer of their own, working alongside you in chat.",
     subDescription: [
@@ -72,6 +72,109 @@ export const myProjects = [
   },
   {
     id: 2,
+    status: "active",
+    title: "EchoLab : Text-to-Speech and Voice Cloning",
+    description:
+      "A multi-tenant text-to-speech platform where teams generate natural speech from a library of system voices or from voices they clone from a short audio sample.",
+    subDescription: [
+      "Built a Next.js 16 and React 19 app with a tRPC API, Prisma on PostgreSQL and Clerk Organizations, so every voice and generation is scoped to a workspace.",
+      "Served the Chatterbox TTS model from a serverless GPU endpoint on Modal, reading voice samples straight from object storage and returning WAV audio.",
+      "Added voice cloning from an uploaded or in-browser recording, 20+ seeded system voices, tunable generation sliders and a replayable history with a waveform player.",
+      "Protected the service with invitation-only access and per-workspace rate limits on generations and voice creation.",
+    ],
+    href: "https://echolab-production-7b71.up.railway.app/",
+    sourceCode: "",
+    logo: "/assets/logos/echolab_logo.svg",
+    image: "/assets/projects/echolab-voice-tts.jpg",
+    tags: [
+      {
+        id: 1,
+        name: "Next.js",
+        path: "/assets/logos/nextjs.svg",
+      },
+      {
+        id: 2,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "TypeScript",
+        path: "/assets/logos/typescript.svg",
+      },
+      {
+        id: 4,
+        name: "Tailwind CSS",
+        path: "/assets/logos/tailwindcss.svg",
+      },
+      {
+        id: 5,
+        name: "Clerk",
+        path: "/assets/logos/clerk.svg",
+      },
+      {
+        id: 6,
+        name: "Modal",
+        path: "/assets/logos/modal.svg",
+      },
+    ],
+  },
+  {
+    id: 3,
+    status: "active",
+    title: "Wren : Visual Browser Automation Builder",
+    description:
+      "A visual workflow builder where you compose browser automations on a canvas, hand tasks to an AI agent and run them in a real cloud browser while each step reports back live.",
+    subDescription: [
+      "Built a Next.js 16 and React 19 app with a React Flow canvas, where a workflow is a graph stored as JSONB and scoped to a Clerk organization.",
+      "Ran each workflow as a durable Trigger.dev task that opens a Browserbase session and walks the nodes in order, streaming status, duration and output to the client in real time.",
+      "Added open, act, extract, observe, agent and email nodes, with placeholders that pass one node's output into later steps and a registry that makes new nodes a three-file change.",
+      "Gated plans on both client and server with Clerk Billing, added session replay and made the canvas multiplayer with Liveblocks.",
+    ],
+    href: "https://browser-automation-production-d49d.up.railway.app/",
+    sourceCode: "",
+    logo: "",
+    image: "/assets/projects/wren-workflow-builder.jpg",
+    tags: [
+      {
+        id: 1,
+        name: "Next.js",
+        path: "/assets/logos/nextjs.svg",
+      },
+      {
+        id: 2,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "TypeScript",
+        path: "/assets/logos/typescript.svg",
+      },
+      {
+        id: 4,
+        name: "Tailwind CSS",
+        path: "/assets/logos/tailwindcss.svg",
+      },
+      {
+        id: 5,
+        name: "Clerk",
+        path: "/assets/logos/clerk.svg",
+      },
+      {
+        id: 6,
+        name: "Trigger.dev",
+        path: "/assets/logos/triggerdotdev.svg",
+      },
+      {
+        id: 7,
+        name: "Neon",
+        path: "/assets/logos/neon.svg",
+      },
+    ],
+  },
+  {
+    id: 4,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "active",
     title: "MLOps for a CV Model",
@@ -136,7 +239,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 3,
+    id: 5,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "active",
     title: "Audio Classification CNN",
@@ -181,7 +284,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 4,
+    id: 6,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "wip",
     title: "Multimodal Emotion Recognition",
@@ -200,7 +303,7 @@ export const myProjects = [
     tags: [],
   },
   {
-    id: 5,
+    id: 7,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "disabled",
     title: "AI Game Generation Engine",
@@ -219,7 +322,7 @@ export const myProjects = [
     tags: [],
   },
   {
-    id: 6,
+    id: 8,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "disabled",
     title: "Vision-Language Model (VLM) Fine-Tuning",
@@ -238,7 +341,7 @@ export const myProjects = [
     tags: [],
   },
   {
-    id: 7,
+    id: 9,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "disabled",
     title: "Real-Time Video Understanding System",
@@ -257,7 +360,7 @@ export const myProjects = [
     tags: [],
   },
   {
-    id: 8,
+    id: 10,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "disabled",
     title: "Diffusion-Based Synthetic Data Generator",
@@ -276,7 +379,7 @@ export const myProjects = [
     tags: [],
   },
   {
-    id: 9,
+    id: 11,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
     status: "disabled",
     title: "Vision-Language-Action Agent in Simulation",

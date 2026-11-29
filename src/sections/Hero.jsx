@@ -8,6 +8,8 @@ import { easing } from "maath";
 import { Suspense } from "react";
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import Loader from "../components/Loader";
+import CanvasGuard from "../components/CanvasGuard";
+import RobotFallback from "../components/RobotFallback";
 
 const Hero = () => {
   const isMobile = useMediaQuery({ maxWidth: 853 });
@@ -24,6 +26,13 @@ const Hero = () => {
         className="absolute inset-0"
         style={{ width: "100vw", height: "100svh", y: robotY }}
       >
+        <CanvasGuard
+          fallback={
+            <div className="absolute inset-0 flex items-end justify-center pb-[6svh] pointer-events-none md:items-center md:justify-end md:pb-0 md:pr-[12vw]">
+              <RobotFallback className="w-auto h-[34svh] md:h-[62svh]" />
+            </div>
+          }
+        >
         <Canvas
           camera={{ position: [0, 1, 4.2] }}
           dpr={isMobile ? [1, 1.25] : [1, 2]}
@@ -36,7 +45,7 @@ const Hero = () => {
             <directionalLight position={[4, 2, -3]} intensity={2.2} color="#ff8a50" />
             <pointLight position={[-3, 2, 2]} intensity={1} color="#ca2f8c" />
             <pointLight position={[2, -2, 3]} intensity={2.5} color="#33c2cc" />
-            <fog attach="fog" args={["#2a0f3a", 5, 14]} />
+            <fog attach="fog" args={["#1a0f22", 5, 14]} />
             <Environment resolution={isMobile ? 64 : 128}>
               <Lightformer form="rect" intensity={3} color="#ff8a50" position={[0, 1, -6]} scale={[14, 4, 1]} />
               <Lightformer form="rect" intensity={1} color="#ca2f8c" position={[-6, 3, 2]} rotation-y={Math.PI / 2} scale={[8, 6, 1]} />
@@ -52,13 +61,14 @@ const Hero = () => {
             <Rig />
           </Suspense>
         </Canvas>
+        </CanvasGuard>
         {/* Film look: soft vignette and fine grain over the 3D layer */}
         <div
           aria-hidden="true"
           className="absolute inset-0 pointer-events-none"
           style={{
             background:
-              "radial-gradient(ellipse at 60% 50%, transparent 45%, rgba(3,4,18,0.55) 100%)",
+              "radial-gradient(ellipse at 60% 50%, transparent 45%, rgba(10,10,10,0.55) 100%)",
           }}
         />
         <div
