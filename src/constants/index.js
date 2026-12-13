@@ -283,6 +283,9 @@ export const myProjects = [
       },
     ],
   },
+
+  // Not finished yet (WIP / disabled) — uncomment to show again.
+  /*
   {
     id: 6,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
@@ -397,6 +400,7 @@ export const myProjects = [
     image: "/assets/projects/vla-agent.jpg",
     tags: [],
   },
+  */
 ];
 
 export const mySocials = [
@@ -433,7 +437,7 @@ export const experiences = [
     ],
   },
   {
-    title: "Associate Digital Engineer — C++/Qt Software Engineer",
+    title: "AI — C++/Qt Software Engineer",
     job: "Capgemini Engineering (Aerospace projects)",
     location: "Toulouse, France",
     date: "Nov 2022 – Present",
