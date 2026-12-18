@@ -119,6 +119,7 @@ export const myProjects = [
       },
     ],
   },
+  /*
   {
     id: 3,
     status: "active",
@@ -173,6 +174,7 @@ export const myProjects = [
       },
     ],
   },
+  */
   {
     id: 4,
     // "active" | "wip" (work in progress, not clickable) | "disabled" (not clickable)
